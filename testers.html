@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://bwqqevoaorjdvrctcmgs.supabase.co; base-uri 'none'; form-action 'none'; frame-src 'none'">
+ <meta name="robots" content="noindex">
+ <meta name="description" content="Request access to the Gelivery Android test, then follow the Google Play installation steps.">
+ <meta property="og:title" content="Try Gelivery">
+ <meta property="og:description" content="Request tester access with your Play Store email. One page with all the installation links.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://rythmix.github.io/gelivery-privacy/testers.html">
+ <meta property="og:image" content="https://rythmix.github.io/gelivery-privacy/gelivery-tester-invite.png">
+ <link rel="canonical" href="https://rythmix.github.io/gelivery-privacy/testers.html">
+ <link rel="icon" href="gelivery-customer-icon-512.png" type="image/png">
+ <link rel="stylesheet" href="testers.css">
+ <script src="testers.js" defer></script>
+ <title>Try Gelivery · Tester access</title>
+</head>
+<body>
+ <a class="skip" href="#tester-page">Skip to tester access</a>
+ <header class="masthead"><div class="brand"><img src="gelivery-customer-icon-512.png" alt="" width="54" height="54"><div>Gelivery<span>A little local. A lot to love.</span></div></div></header>
+ <main id="tester-page">
+  <section class="hero">
+   <span class="eyebrow">ANDROID TEST VERSION</span>
+   <h1>A little taste of<br>what’s coming.</h1>
+   <p>Help us test Gelivery. Start with the email you use in Google Play.</p>
+  </section>
+  <aside id="browser-help" class="notice" hidden>
+   <strong>Opened in Messenger?</strong><p>Open this page in Chrome to choose the right Google account. Messenger’s login does not affect Google Play.</p>
+   <a id="chrome-link" class="button button-dark" href="intent://rythmix.github.io/gelivery-privacy/testers.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Frythmix.github.io%2Fgelivery-privacy%2Ftesters.html;end">Open in Chrome</a>
+   <p class="fine">If that does not open Chrome, use Messenger’s ⋮ or ⋯ menu and choose Open in browser, or copy this page’s link below.</p>
+  </aside>
+  <aside id="apple-help" class="notice" hidden><strong>This test is for Android.</strong><p>Open this page on an Android phone or tablet to install Gelivery.</p></aside>
+  <section class="panel request-panel" aria-labelledby="request-title">
+   <div class="section-heading"><span class="step" aria-hidden="true">1</span><div><h2 id="request-title">Request tester access</h2><p>Your email goes to Gelivery for manual approval.</p></div></div>
+   <form id="tester-form" novalidate>
+    <label for="tester-email">Your Play Store email</label>
+    <input id="tester-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="you@gmail.com" required aria-describedby="email-help form-error">
+    <p id="email-help" class="field-help">In Play Store, tap your profile picture to check which email is selected.</p>
+    <div class="trap" aria-hidden="true"><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    <label class="consent"><input id="tester-consent" type="checkbox" required><span>I agree to send my email to Gelivery to request tester access. <a href="privacy.html#tester-access">Privacy details</a></span></label>
+    <p id="form-error" class="form-error" role="alert" hidden></p>
+    <button id="request-button" class="button button-red" type="submit" disabled><span class="spinner" aria-hidden="true" hidden></span><span id="request-label">Request tester access</span></button>
+    <p id="request-status" class="request-status" role="status" aria-live="polite" hidden></p>
+    <noscript><p class="form-error">Enable JavaScript to submit this form, or <a href="mailto:g.j.m.manglicmot@gmail.com?subject=Gelivery%20tester%20access%20request">email Gelivery with your Play Store email</a>.</p></noscript>
+   </form>
+   <p class="fine request-note">This requests access only. Gelivery will add approved emails to the tester list. It does not create a customer account or join Google’s test for you.</p>
+   <details><summary>Having trouble sending?</summary><p class="fine">You can also <a href="mailto:g.j.m.manglicmot@gmail.com?subject=Gelivery%20tester%20access%20request&body=Please%20add%20my%20Google%20Play%20email%20to%20Gelivery%E2%80%99s%20tester%20list%3A%0A%0A">open an email request</a>. Add your Play Store email and tap Send in your email app.</p></details>
+  </section>
+  <section class="panel" aria-labelledby="install-title">
+   <div class="section-heading"><span class="step" aria-hidden="true">2</span><div><h2 id="install-title">Once you’ve been added</h2><p>Use the same invited email in your browser and Play Store.</p></div></div>
+   <div class="install-links">
+    <a class="link-row" href="https://accounts.google.com/" rel="noreferrer"><span class="link-symbol" aria-hidden="true">G</span><span><strong>Sign in to Google</strong><small>Open in Chrome and select your invited email.</small></span></a>
+    <a class="link-row" href="https://play.google.com/apps/internaltest/4701645128942052483" rel="noreferrer"><span class="link-symbol" aria-hidden="true">✓</span><span><strong>Join the Gelivery test</strong><small>Tap Become a tester or Accept invitation.</small></span></a>
+    <a class="link-row" href="https://play.google.com/store/apps/details?id=ph.masbate.delivery.customer" rel="noreferrer"><span class="link-symbol play" aria-hidden="true">▷</span><span><strong>Install from Google Play</strong><small>After joining, tap Install on the app’s page.</small></span></a>
+   </div>
+   <p class="account-note">Parehong email ang piliin sa browser at Play Store.</p>
+   <a class="guide-link" href="install.html">Open the full installation guide</a>
+   <details><summary>Not invited or can’t install?</summary><div class="help-content"><p>If Google says you are not invited, check that your email has been added before joining. This form does not change your tester access automatically.</p><p>To switch emails in Play Store, tap your profile picture, then the arrow beside your email. Choose the same account on Google’s invitation page.</p><p>Google may show the temporary name “ph.masbate.delivery.customer (unreviewed)” while this test is awaiting its first app review.</p><p>If it still fails, send Gelivery the error and your phone or tablet model. Do not send passwords or verification codes.</p></div></details>
+  </section>
+  <section class="share-section" aria-labelledby="share-title">
+   <div><h2 id="share-title">One scan. All the steps.</h2><p>Share this page with another Android tester.</p></div>
+   <a class="qr-link" href="gelivery-tester-invite.png" download="Gelivery-Tester-Invite.png" aria-label="Save the Gelivery tester invitation QR image"><img src="gelivery-tester-qr.png" alt="QR code opening this Gelivery tester access page" width="220" height="220"></a>
+   <a class="save-qr" href="gelivery-tester-invite.png" download="Gelivery-Tester-Invite.png">Save Gelivery QR invitation</a>
+   <div class="share-actions"><button id="copy-link" class="button button-light" type="button">Copy page link</button><button id="share-link" class="button button-light" type="button" hidden>Share page</button></div>
+   <label class="sr-only" for="page-url">Tester access page link</label><input id="page-url" class="page-url" readonly type="text" value="https://rythmix.github.io/gelivery-privacy/testers.html" spellcheck="false">
+   <p id="copy-status" class="fine" role="status" aria-live="polite"></p>
+  </section>
+ </main>
+ <footer><p>Gelivery Android testing · Invited Google accounts only</p><nav aria-label="Gelivery information"><a href="privacy.html">Privacy</a><a href="data-deletion.html">Data requests</a><a href="mailto:g.j.m.manglicmot@gmail.com?subject=Gelivery%20tester%20help">Contact Gelivery</a></nav><p>Never share passwords or verification codes.</p></footer>
+</body>
+</html>
